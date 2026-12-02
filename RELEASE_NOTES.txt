@@ -1,0 +1,1 @@
+First release: live charger draw in the menu bar, plus every port's charger with what it offers and which one is in use.
